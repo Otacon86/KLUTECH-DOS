@@ -1,0 +1,56 @@
+[1/2] Starte Python-Build (D:\DEV\KLUTECH-DOS\scripts\build_os.py)...
+============================================================
+KLUTECH-DOS v0.2701 - Build
+============================================================
+
+[1/4] Assemblieren mit wasm.exe...
+  WASM: D:\watcom\binnt\wasm.exe -0 D:\DEV\KLUTECH-DOS\src\boot\boot.asm (cwd=D:\DEV\KLUTECH-DOS\obj)
+    Open Watcom x86 Assembler Version 2.0 beta Dec  7 2026 08:57:28 (32-bit)
+    Copyright (c) 2002-2026 The Open Watcom Contributors. All Rights Reserved.
+    Portions Copyright (c) 1992-2002 Sybase, Inc. All Rights Reserved.
+    Source code is available under the Sybase Open Watcom Public License.
+    See https://github.com/open-watcom/open-watcom-v2#readme for details.
+    D:\DEV\KLUTECH-DOS\src\boot\boot.asm: 301 lines, 0 warnings, 0 errors
+  WASM: D:\watcom\binnt\wasm.exe -0 D:\DEV\KLUTECH-DOS\src\tools\khformat.asm (cwd=D:\DEV\KLUTECH-DOS\obj)
+    Open Watcom x86 Assembler Version 2.0 beta Dec  7 2026 08:57:28 (32-bit)
+    Copyright (c) 2002-2026 The Open Watcom Contributors. All Rights Reserved.
+
+FEHLER: wasm.exe fehlgeschlagen fuer D:\DEV\KLUTECH-DOS\src\khcommand\khcommand.asm (code 5):
+D:\DEV\KLUTECH-DOS\src\khcommand\khcommand.asm(527): Error! E040: Invalid instruction operands
+D:\DEV\KLUTECH-DOS\src\khcommand\khcommand.asm(670): Error! E299: 'dir_err' is already defined
+D:\DEV\KLUTECH-DOS\src\khcommand\khcommand.asm(1973): Error! E046: Symbol already defined
+D:\DEV\KLUTECH-DOS\src\khcommand\khcommand.asm(1974): Error! E046: Symbol already defined
+D:\DEV\KLUTECH-DOS\src\khcommand\khcommand.asm(1994): Error! E046: Symbol already defined
+    Portions Copyright (c) 1992-2002 Sybase, Inc. All Rights Reserved.
+    Source code is available under the Sybase Open Watcom Public License.
+    See https://github.com/open-watcom/open-watcom-v2#readme for details.
+    D:\DEV\KLUTECH-DOS\src\tools\khformat.asm: 1343 lines, 0 warnings, 0 errors
+  WASM: D:\watcom\binnt\wasm.exe -0 D:\DEV\KLUTECH-DOS\src\tools\khpm.asm (cwd=D:\DEV\KLUTECH-DOS\obj)
+    Open Watcom x86 Assembler Version 2.0 beta Dec  7 2026 08:57:28 (32-bit)
+    Copyright (c) 2002-2026 The Open Watcom Contributors. All Rights Reserved.
+    Portions Copyright (c) 1992-2002 Sybase, Inc. All Rights Reserved.
+    Source code is available under the Sybase Open Watcom Public License.
+    See https://github.com/open-watcom/open-watcom-v2#readme for details.
+    D:\DEV\KLUTECH-DOS\src\tools\khpm.asm: 1188 lines, 0 warnings, 0 errors
+  WASM: D:\watcom\binnt\wasm.exe -0 D:\DEV\KLUTECH-DOS\src\khio\khio.asm (cwd=D:\DEV\KLUTECH-DOS\obj)
+    Open Watcom x86 Assembler Version 2.0 beta Dec  7 2026 08:57:28 (32-bit)
+    Copyright (c) 2002-2026 The Open Watcom Contributors. All Rights Reserved.
+    Portions Copyright (c) 1992-2002 Sybase, Inc. All Rights Reserved.
+    Source code is available under the Sybase Open Watcom Public License.
+    See https://github.com/open-watcom/open-watcom-v2#readme for details.
+    D:\DEV\KLUTECH-DOS\src\khio\khio.asm: 302 lines, 0 warnings, 0 errors
+  WASM: D:\watcom\binnt\wasm.exe -0 D:\DEV\KLUTECH-DOS\src\khdos\khdos.asm (cwd=D:\DEV\KLUTECH-DOS\obj)
+    Open Watcom x86 Assembler Version 2.0 beta Dec  7 2026 08:57:28 (32-bit)
+    Copyright (c) 2002-2026 The Open Watcom Contributors. All Rights Reserved.
+    Portions Copyright (c) 1992-2002 Sybase, Inc. All Rights Reserved.
+    Source code is available under the Sybase Open Watcom Public License.
+    See https://github.com/open-watcom/open-watcom-v2#readme for details.
+    D:\DEV\KLUTECH-DOS\src\khdos\khdos.asm: 335 lines, 0 warnings, 0 errors
+  WASM: D:\watcom\binnt\wasm.exe -0 D:\DEV\KLUTECH-DOS\src\khcommand\khcommand.asm (cwd=D:\DEV\KLUTECH-DOS\obj)
+    Open Watcom x86 Assembler Version 2.0 beta Dec  7 2026 08:57:28 (32-bit)
+    Copyright (c) 2002-2026 The Open Watcom Contributors. All Rights Reserved.
+    Portions Copyright (c) 1992-2002 Sybase, Inc. All Rights Reserved.
+    Source code is available under the Sybase Open Watcom Public License.
+    See https://github.com/open-watcom/open-watcom-v2#readme for details.
+    D:\DEV\KLUTECH-DOS\src\khcommand\khcommand.asm: 2060 lines, 0 warnings, 5 errors
+FEHLER: Build oder Zeitstempel abgebrochen.

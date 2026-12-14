@@ -1,0 +1,10 @@
+; KLUTECH-DOS Beispiel-Konfiguration
+;
+; Unterstützte Befehle (initial):
+;   COUNTRY=<Landcode>,....
+;   DEVICE=<Treiber>,....
+;   KEYB <Datei>,,[<Tastenbelegung>]
+;
+; Hinweis: Dies ist ein Platzhalter; der Parser in KHDOS.SYS
+; erkennt anfangs Kommentarzeilen (';' oder 'REM'), leere Zeilen
+; und die Schlüsselwörter COUNTRY=, DEVICE=, KEYB.

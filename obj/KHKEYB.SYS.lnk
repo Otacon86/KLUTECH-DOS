@@ -1,0 +1,4 @@
+format raw bin
+option quiet
+name D:\DEV\KLUTECH-DOS\build\KHKEYB.SYS
+file D:\DEV\KLUTECH-DOS\obj\khkeyb.obj

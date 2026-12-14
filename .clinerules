@@ -1,0 +1,13 @@
+# KLUTECH-DOS v0.2701 - Cline Rules
+- Projekt: Eigenstaendiges Open-Source-DOS (Freeware, Deutsch) fuer Intel 80386, 4 MB RAM, 1.44 MB Diskette (FAT12).
+- Autor: Otacon86.
+- Kern-Einstieg: `KHIO.SYS` ersetzt `MKIO.SYS` vollstaendig. Der Bootsektor sucht `KHIO    SYS` im FAT12-Root-Verzeichnis und springt nach `1000h:0000h` in ein Raw-Binary ohne Header.
+- Assembler & C-Aufteilung: Kritische Boot-/Einstiegsteile (`src\boot\boot.asm`, `src\khio\khio.asm`, `src\khdos\khdos.asm`) in 8086/386-kompatiblem Assembler mit `wasm` und `wlink format raw bin` bauen; `boot.bin` immer mit `offset=0x7C00` linken und `generate_boot.py` nicht im Build-Skript aufrufen; alle Komponenten (`KHIO.SYS`, `KHDOS.SYS`, `KHCOMMAND.COM`) folgen derselben Assembler-Architektur.
+- Compiler: Open Watcom C/C++ und Assembler (`wcc`, `wcl`, `wasm`, `wlink`).
+- Ziel-CPU: 80386 (`-3`), Speicheroptimierung (`-os`), C89-kompatibler Stil (Variablen zu Beginn von Bloecken deklarieren).
+- Keine modernen Windows-APIs (`<windows.h>`) oder POSIX-Header (`<unistd.h>`).
+- Fuer BIOS/DOS-Funktionen `<dos.h>`, `<i86.h>`, `int86()`, `int86x()` oder `#pragma aux` nutzen.
+- Alle Meldungen, Kommentare und Hilfetexte auf Deutsch.
+- Aenderungen immer nur in klar benannten Dateien vornehmen und kurz erklaeren, was geaendert wurde.
+- Open-Watcom-Verzeichnis: `D:\WATCOM` (exakte Ordnernamen pruefen, da frueher Tippfehler wie `d:\watcoom` bzw. `d:\waton` vorkamen).
+- Terminal-Umgebung: VS Code integriert standardmaessig PowerShell (`PS ...>`). In PowerShell `./build.bat` oder `cmd /c build.bat` verwenden und PowerShell-Syntax beachten (kein `&&` wie in Bash/CMD, sondern `;` oder getrennte Befehle).

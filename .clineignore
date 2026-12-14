@@ -1,0 +1,11 @@
+obj/
+build/
+img/
+bin/
+*.obj
+*.bin
+*.img
+*.sys
+*.com
+*.map
+*.lst

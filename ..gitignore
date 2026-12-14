@@ -1,0 +1,26 @@
+Build-Artefakte und temporaere Open-Watcom-Dateien
+
+obj/
+build/
+bin/
+img/*.img
+*.obj
+*.lnk
+*.map
+*.err
+*.lst
+*.sym
+
+Python
+
+pycache/
+*.py[cod]
+.venv/
+venv/
+
+Editor / Betriebssystem
+
+.vscode/
+.DS_Store
+Thumbs.db
+Desktop.ini
